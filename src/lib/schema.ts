@@ -11,6 +11,16 @@ export function personSchema() {
     url: siteUrl,
     jobTitle: "Founder & Chief Strategy Officer, ReTHINK CNERGY",
     description: siteConfig.positioning,
+    telephone: siteConfig.phone,
+    email: siteConfig.email,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: siteConfig.phone,
+      email: siteConfig.email,
+      contactType: "general",
+      areaServed: "Worldwide",
+      availableLanguage: "English",
+    },
     worksFor: {
       "@id": `${siteUrl}/#organization`,
     },
@@ -25,6 +35,18 @@ export function personSchema() {
     workExample: books.map((book) => ({
       "@id": `${siteUrl}/books/${book.slug}#book`,
     })),
+  };
+}
+
+export function speakableWebPageSchema(url: string, cssSelectors: string[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    url,
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: cssSelectors,
+    },
   };
 }
 

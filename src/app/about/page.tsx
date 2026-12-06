@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const theWork = [
   "Founder and chief strategy officer, ReTHINK CNERGY",
   "Founder, Powerful Blueprints",
-  "30 years, several countries, C-level roles across multinational companies",
+  "25+ years, several countries, C-level roles across multinational companies",
 ];
 
 const offTheClock = [
