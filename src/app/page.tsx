@@ -1,11 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { siteConfig } from "@/lib/data/site";
+import { siteConfig, siteUrl } from "@/lib/data/site";
 import { books, getBookBySlug } from "@/lib/data/books";
 import { pressFeatures } from "@/lib/data/media";
 import { homeFaq } from "@/lib/data/faq";
-import { faqPageSchema } from "@/lib/schema";
+import { faqPageSchema, speakableWebPageSchema } from "@/lib/schema";
 import HeroCarousel from "@/components/HeroCarousel";
 import JsonLd from "@/components/JsonLd";
 import Marquee from "@/components/Marquee";
@@ -39,6 +39,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={faqPageSchema(homeFaq)} />
+      <JsonLd data={speakableWebPageSchema(siteUrl, ["[data-speakable]", "h1"])} />
 
       {/* Hero — full-bleed photo carousel, nav floats transparent over it */}
       <section className="relative flex h-screen min-h-[36rem] items-end overflow-hidden bg-black text-white">
@@ -216,7 +217,10 @@ export default function HomePage() {
             {homeFaq.map((faq) => (
               <div key={faq.question}>
                 <h2 className="text-display-xxs">{faq.question}</h2>
-                <p className="mt-3 text-base leading-relaxed text-foreground/80">
+                <p
+                  data-speakable
+                  className="mt-3 text-base leading-relaxed text-foreground/80"
+                >
                   {faq.answer}
                 </p>
               </div>
