@@ -30,9 +30,9 @@ export const siteConfig = {
 export const primaryNav = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Projects", href: "/projects" },
-  { label: "Get Involved", href: "/social-responsibility" },
   { label: "Books", href: "/books" },
+  { label: "Insights", href: "/insights" },
+  { label: "FAQ", href: "/faq" },
   { label: "Events", href: "/events" },
   { label: "Contact", href: "/contact" },
 ] as const;
