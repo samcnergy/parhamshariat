@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SkipLink from "@/components/SkipLink";
 import JsonLd from "@/components/JsonLd";
 import PageLoadWipe from "@/components/PageLoadWipe";
+import AvatarAssistant from "@/components/AvatarAssistant";
 import { personSchema, organizationSchema, serviceSchemas } from "@/lib/schema";
 import { siteConfig, siteUrl } from "@/lib/data/site";
 
@@ -66,6 +67,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <AvatarAssistant />
       </body>
     </html>
   );

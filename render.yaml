@@ -11,3 +11,7 @@ services:
         value: https://wthgmbwsqlgugefwxfhk.supabase.co
       - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
         sync: false
+      - key: NUANCE_API_KEY
+        sync: false
+      - key: NUANCE_PERSONA_ID
+        value: mira
