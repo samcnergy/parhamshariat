@@ -30,6 +30,14 @@ export default function PrivacyPage() {
             analytics cookies.
           </p>
           <p>
+            This website includes an AI-powered voice assistant. If you choose
+            to use it, it will access your microphone to hear your voice. No
+            camera access is requested. Voice conversations are processed and
+            may be recorded by Nuance Labs, a third-party AI service. The
+            assistant is not a human and does not have access to any account or
+            personal information.
+          </p>
+          <p>
             If you have questions about this policy or want your contact
             form submission deleted, email{" "}
             <a
